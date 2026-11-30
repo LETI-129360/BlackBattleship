@@ -15,10 +15,11 @@ public class UserStory19 {
     private static final String PAGE_URL =
             "https://papergames.io/en/t/create-tournament?game=Battleships";
     private static final By CUSTOMIZE_BUTTON = By.xpath(
-            "(//button[@type='button'])[6]");
-    private static final By BEST_OF_FIVE_OPTION = By.cssSelector(
-            ".tf__field:nth-child(7) "
-                    + ".mat-mdc-tooltip-trigger:nth-child(3) > .choice__label");
+            "//*[self::button or self::a or @role='button']"
+                    + "[contains(normalize-space(.), 'Customize')]");
+    private static final By BEST_OF_FIVE_OPTION = By.xpath(
+            "//app-choice-group[@formcontrolname='maxGamesPerRound']"
+                    + "//label[.//span[normalize-space(.)='Best of 5']]");
     private static final By SELECTED_BEST_OF_FIVE = By.xpath(
             "//app-choice-group[@formcontrolname='maxGamesPerRound']"
                     + "//label[contains(concat(' ', normalize-space(@class), ' '), "
