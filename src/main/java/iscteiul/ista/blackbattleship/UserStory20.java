@@ -15,7 +15,8 @@ public class UserStory20 {
     private static final String PAGE_URL =
             "https://papergames.io/en/t/create-tournament?game=Battleships";
     private static final By CUSTOMIZE_BUTTON = By.xpath(
-            "(//button[@type='button'])[6]");
+            "//*[self::button or self::a or @role='button']"
+                    + "[contains(normalize-space(.), 'Customize')]");
     private static final By TWO_MINUTES_OPTION = By.xpath(
             "//app-choice-group[.//span[normalize-space(.)='2 minutes']]"
                     + "//label[.//span[normalize-space(.)='2 minutes']]");
