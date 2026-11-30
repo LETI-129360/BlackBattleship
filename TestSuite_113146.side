@@ -1,0 +1,233 @@
+{
+  "id": "37df694f-4b75-4f78-abb4-b72559f1465f",
+  "version": "2.0",
+  "name": "TestSuite_113146",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "4496611a-9e59-4be8-88a8-37a76e867704",
+    "name": "UserStoryTest5",
+    "commands": [{
+      "id": "fc1bf1dd-5658-4f3a-bf17-2a530725c2ee",
+      "comment": "",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f45de72d-66ec-4485-a5d5-854919976309",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1467x865",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "55a42970-b68d-4c4c-87db-e03f4a0ab36d",
+      "comment": "Aguardar que o título das regras fique visível.",
+      "command": "waitForElementVisible",
+      "target": "xpath=//*[normalize-space(.)='Rules of Battleship game online']",
+      "targets": [],
+      "value": "10000"
+    }, {
+      "id": "317cc718-d1d5-4507-a836-fde7326acd4a",
+      "comment": "Confirmar que as regras indicam um tabuleiro 10 × 10.",
+      "command": "assertElementPresent",
+      "target": "xpath=//p[contains(normalize-space(.), '10x10 grid')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "42b4b8d3-4a2a-4064-8a6e-0c4d613346b2",
+      "comment": "Confirmar que as regras indicam cinco navios.",
+      "command": "assertElementPresent",
+      "target": "xpath=//p[contains(normalize-space(.), 'a fleet of five ships')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "793beab3-e8d7-42e6-bcbf-918fe3edf397",
+      "comment": "Confirmar que ganha quem afunda toda a frota adversária.",
+      "command": "assertElementPresent",
+      "target": "xpath=//p[contains(normalize-space(.), 'sinks the whole of their opponent') and contains(normalize-space(.), 'fleet wins the game')]",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "ef48d7bc-03d1-4b25-b2c0-46cf748ba4a3",
+    "name": "UserStoryTest18",
+    "commands": [{
+      "id": "020b2f8b-fff3-4680-adf6-6be35491056e",
+      "comment": "",
+      "command": "open",
+      "target": "/en/t/create-tournament?game=Battleships",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b9fb0330-4941-42c5-affb-67854eeded97",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1920x1032",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e2fed5d8-bf95-42c5-bc60-f63c7f9a7299",
+      "comment": "",
+      "command": "click",
+      "target": "css=.tf__field:nth-child(3) > .btn",
+      "targets": [
+        ["css=.tf__field:nth-child(3) > .btn", "css:finder"],
+        ["xpath=(//button[@type='button'])[4]", "xpath:attributes"],
+        ["xpath=//section[2]/button", "xpath:position"],
+        ["xpath=//button[contains(.,'+ Add a description')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "593bbcd1-34c1-41fc-ac8e-5a31186f8f24",
+      "comment": "Aguardar que o campo de descrição fique visível.",
+      "command": "waitForElementVisible",
+      "target": "id=tf-desc",
+      "targets": [],
+      "value": "10000"
+    }, {
+      "id": "299db03d-4bee-4798-bcf9-5709822e1e92",
+      "comment": "",
+      "command": "executeScript",
+      "target": "const campo = document.getElementById('tf-desc'); campo.value = 'Torneio do grupo 7'; campo.dispatchEvent(new Event('input', { bubbles: true }));",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3271c6ef-27c4-4d00-aee0-27034631b8a7",
+      "comment": "Confirmar que a descrição aparece na pré-visualização.",
+      "command": "assertElementPresent",
+      "target": "xpath=//*[not(self::textarea) and not(.//textarea) and normalize-space(.)='Torneio do grupo 7']",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "68100690-d32d-4a9c-8898-4ff1f589841d",
+      "comment": "Confirmar que o contador mostra 18 de 1000 caracteres.",
+      "command": "assertElementPresent",
+      "target": "xpath=//*[translate(normalize-space(.), ' ', '')='18/1000']",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "59529ca8-4722-4650-969e-5fc89eb0d182",
+    "name": "UserStoryTest19",
+    "commands": [{
+      "id": "6b669dee-e890-41ac-b7be-437129caae23",
+      "comment": "",
+      "command": "open",
+      "target": "/en/t/create-tournament?game=Battleships",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "542e57f3-9a2e-47e4-b010-d9fbfa6ceb71",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1920x1032",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1a59983d-9219-44c9-ada5-dc3e071a804e",
+      "comment": "Abrir as opções de configuração da partida.",
+      "command": "click",
+      "target": "xpath=(//button[@type='button'])[6]",
+      "targets": [
+        ["css=.btn:nth-child(2)", "css:finder"],
+        ["xpath=(//button[@type='button'])[6]", "xpath:attributes"],
+        ["xpath=//section[5]/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'+ Customize')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9d0136e5-f633-4592-bbb1-41bfd6f08ca4",
+      "comment": "Selecionar o formato Best of 5.",
+      "command": "click",
+      "target": "css=.tf__field:nth-child(7) .mat-mdc-tooltip-trigger:nth-child(3) > .choice__label",
+      "targets": [
+        ["css=.tf__field:nth-child(7) .mat-mdc-tooltip-trigger:nth-child(3) > .choice__label", "css:finder"],
+        ["xpath=//label[3]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Best of 5')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "18ad3e79-d1b6-4394-bbbd-0fe86af75bbb",
+      "comment": "Confirmar que o resumo FORMAT mostra Best of 5.",
+      "command": "assertElementPresent",
+      "target": "xpath=//*[normalize-space(.)='Format' or normalize-space(.)='FORMAT']/parent::*[.//*[normalize-space(.)='Best of 5']]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0514c8d8-9459-429d-968a-b55c3a2b78a4",
+      "comment": "Confirmar que a opção Best of 5 ficou selecionada.",
+      "command": "assertElementPresent",
+      "target": "xpath=//app-choice-group[@formcontrolname='maxGamesPerRound']//label[contains(concat(' ', normalize-space(@class), ' '), ' choice--selected ')][.//span[normalize-space(.)='Best of 5']]",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "9e43e814-3c38-4a89-8756-113146000020",
+    "name": "UserStoryTest20",
+    "commands": [{
+      "id": "12e410ab-a64a-4930-a454-113146200001",
+      "comment": "Abrir a página de criação de um torneio de Batalha Naval.",
+      "command": "open",
+      "target": "/en/t/create-tournament?game=Battleships",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b00a7553-b65c-4c56-a090-113146200002",
+      "comment": "Usar uma janela suficientemente larga para apresentar o formulário completo.",
+      "command": "setWindowSize",
+      "target": "1920x1032",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "634fd340-7fda-4eb7-bb1b-113146200003",
+      "comment": "Abrir as opções de configuração da partida.",
+      "command": "click",
+      "target": "xpath=(//button[@type='button'])[6]",
+      "targets": [
+        ["xpath=//button[contains(normalize-space(.), 'Customize')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b624379b-213b-4310-a1ec-113146200004",
+      "comment": "Aguardar que a opção de dois minutos fique disponível.",
+      "command": "waitForElementVisible",
+      "target": "xpath=//app-choice-group[.//span[normalize-space(.)='2 minutes']]//label[.//span[normalize-space(.)='2 minutes']]",
+      "targets": [],
+      "value": "10000"
+    }, {
+      "id": "b707096b-dac6-4eb1-b43c-113146200005",
+      "comment": "Selecionar dois minutos por jogador.",
+      "command": "click",
+      "target": "xpath=//app-choice-group[.//span[normalize-space(.)='2 minutes']]//label[.//span[normalize-space(.)='2 minutes']]",
+      "targets": [
+        ["xpath=//span[normalize-space(.)='2 minutes']", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ae2678ac-97f0-4b80-ac40-113146200006",
+      "comment": "Confirmar que a opção 2 minutes ficou selecionada.",
+      "command": "assertElementPresent",
+      "target": "xpath=//app-choice-group[.//span[normalize-space(.)='2 minutes']]//label[contains(concat(' ', normalize-space(@class), ' '), ' choice--selected ')][.//span[normalize-space(.)='2 minutes']]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "02948cd5-6ba2-48d9-9745-113146200007",
+      "comment": "Confirmar que o resumo TIME / PLAYER mostra 2 minutes.",
+      "command": "assertElementPresent",
+      "target": "xpath=//*[normalize-space(.)='Time / player' or normalize-space(.)='TIME / PLAYER']/parent::*[.//*[normalize-space(.)='2 minutes']]",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "3df93e58-d3f3-4e42-b52d-9de9f958bfab",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["4496611a-9e59-4be8-88a8-37a76e867704"]
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}
