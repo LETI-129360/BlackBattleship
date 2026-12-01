@@ -281,4 +281,4 @@ A separação Page Object Model é mantida nas duas versões. A principal difere
 Ver a documentação de [Page Objects e Page Factory do Selenide](https://selenide.org/documentation/page-objects.html)
 e da [integração Allure com Selenide](https://allurereport.org/docs/selenide/).
 
-Relatório da validação com JUnit 6.0.1 (4 testes aprovados): [TestSuite_129360_2026-12-01_14-00-26](reports/TestSuite_129360_2026-12-01_14-00-26/index.html).
+Relatório da suite com JUnit 5.11.3 (4 testes aprovados): [TestSuite_129360](reports/allure-results-report-2026-12-01_13-54-15_TestSuite_129360/index.html).
