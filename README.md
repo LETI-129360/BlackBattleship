@@ -32,8 +32,8 @@ formato e duração na pré-visualização do torneio, o pedido de nickname e o 
 restrito a «My tournaments». A entrada contra o robot chegou a uma ligação de
 sala; a partida completa e a entrada de um amigo não ficaram validadas.
 
-Esta inspeção é preparatória: a bateria de aceitação ainda terá de ser gravada,
-implementada e executada. As opções efetivas podem depender da sessão, do plano
+Esta inspeção foi preparatória; os cenários automatizados disponíveis estão
+descritos na secção da Parte 2. As opções efetivas podem depender da sessão, do plano
 e das permissões. A disponibilidade de um formulário não comprova autorização
 para criar ou iniciar o torneio.
 
@@ -183,8 +183,8 @@ Como visitante, quero escolher um nickname, para me identificar ao entrar no jog
 ### Cenários para gravação e implementação
 
 Os cenários abaixo especificam preparação, ação e resultado observável. «Direto»
-significa que não depende de concluir uma partida ou criar torneios; a bateria
-formal continua por implementar. «Condicionado» identifica os dados ou serviços
+significa que não depende de concluir uma partida ou criar torneios.
+«Condicionado» identifica os dados ou serviços
 adicionais necessários. Os resultados devem ser verificados na interface.
 
 | US | Preparação e ação principal | Resultado a verificar | Execução |
@@ -211,8 +211,6 @@ adicionais necessários. Os resultados devem ser verificados na interface.
 | US20 | Abrir «Customize»; escolher dois minutos por jogador. | Opção selecionada e resumo «TIME / PLAYER» atualizado. | Direto; não submeter. |
 | US21 | Sessão nova; abrir pedido de nickname e preencher `Lab5Jogador`. | «Continue» desativado antes e disponível depois do preenchimento. | Direto; não exige concluir a entrada na sala. |
 
-
-
 ## Testes da suite TestSuite_129360
 
 Os quatro cenários de `TestSuite_129360.side` estão convertidos para Selenium com
@@ -224,3 +222,63 @@ JUnit 5 e Page Object Model em `src/test/java/iscteiul/ista/blackbattleship/`:
 | `UserStoryTest9` | `UserStory9.java` | `UserStory9Test.java` |
 | `UserStoryTest10` | `UserStory10.java` | `UserStory10Test.java` |
 | `UserStoryTest17` | `UserStory17.java` | `UserStory17Test.java` |
+
+## Parte 2 — TestSuite_129360 com Selenide e Allure
+
+Suite individual do aluno **129360**, com novas versões dos quatro cenários da
+Parte 1. Todos os ficheiros desta suite ficam em `src/test/java`, com pacotes
+distintos para páginas e testes:
+
+```text
+iscteiul/ista/blackbattleship/suite129360/
+├── pages/
+│   ├── GuestGamePage.java
+│   ├── TournamentNamePage.java
+│   ├── TournamentGamePage.java
+│   └── RankaPage.java
+└── tests/
+    ├── SelenideUserStory1Test.java
+    ├── SelenideUserStory9Test.java
+    ├── SelenideUserStory10Test.java
+    └── SelenideUserStory17Test.java
+```
+
+Cada página declara campos `SelenideElement` com `@FindBy`, inicializados pela
+Page Factory através de `Selenide.open(url, PageClass.class)`. Os seletores e as
+interações ficam nas páginas; as condições de aceitação ficam nos testes.
+Cada cenário abre uma sessão Chrome nova e fecha-a no final. Não depende de
+outro teste nem de uma sessão de utilizador previamente autenticada.
+
+| Cenário | Verificação mantida da gravação da Parte 1 |
+| --- | --- |
+| US01 | O nome `Lab5Jogador` aparece na sala depois da entrada como convidado. |
+| US09 | O nome `NomeDoTorneio` aparece na pré-visualização do torneio. |
+| US10 | A criação de torneios, aberta a partir do jogo, apresenta `Battleship` selecionado. |
+| US17 | A ligação `Learn more` do painel RANKA abre a página com o título `RANKA`. |
+
+Esta conversão mantém os asserts dos cenários gravados. O nome vazio da US09,
+a identificação do jogo no resumo da US10 e o texto dos 30 dias da US17 são
+critérios adicionais do backlog que não estavam nesses quatro asserts.
+
+### Relatórios Allure
+
+O ficheiro `src/test/resources/allure.properties` configura a saída para
+`target/allure-results`. O listener `AllureSelenide` regista os passos e os
+diagnósticos das falhas. Cada teste também anexa a URL e uma captura final.
+
+### Comparação com Selenium WebDriver
+
+| Aspeto | Versão Selenium da Parte 1 | Versão Selenide da Parte 2 |
+| --- | --- | --- |
+| Page Objects | Campos `By` e operações sobre `WebDriver`. | Campos `@FindBy` com `SelenideElement` e Page Factory. |
+| Sessão | Criação explícita de `ChromeDriver` e `driver.quit()`. | Criação ao abrir uma página e fecho com `Selenide.closeWebDriver()`. |
+| Esperas | `WebDriverWait`, `ExpectedConditions` e pausas entre ações. | Esperas automáticas nos cliques, preenchimentos e condições. |
+| Nome do torneio | Preencher o campo e ler o texto para `assertEquals`. | `setValue(...)` e `shouldHave(exactText(...))`, que aguarda a atualização. |
+| Relatórios | Capturas anexadas manualmente. | Passos e diagnósticos pelo listener, além da captura final. |
+
+A separação Page Object Model é mantida nas duas versões. A principal diferença
+é a redução do código dedicado à sincronização e à gestão do WebDriver.
+Ver a documentação de [Page Objects e Page Factory do Selenide](https://selenide.org/documentation/page-objects.html)
+e da [integração Allure com Selenide](https://allurereport.org/docs/selenide/).
+
+Relatório da suite com JUnit 5.11.3 (4 testes aprovados): [TestSuite_129360](reports/allure-results-report-2026-12-01_13-54-15_TestSuite_129360/index.html).
