@@ -282,3 +282,32 @@ Ver a documentação de [Page Objects e Page Factory do Selenide](https://seleni
 e da [integração Allure com Selenide](https://allurereport.org/docs/selenide/).
 
 Relatório da suite com JUnit 5.11.3 (4 testes aprovados): [TestSuite_129360](reports/allure-results-report-2026-12-01_13-54-15_TestSuite_129360/index.html).
+
+## Parte 2 — TestSuite_113146 com Selenide e Allure
+
+A suite do aluno 113146 converte os quatro cenários da Parte 1. Os Page Objects
+estão em `suite113146.pages` e os testes JUnit em `suite113146.tests`.
+
+| Cenário | Verificação |
+| --- | --- |
+| US05 | As regras apresentam o tabuleiro 10 × 10, a frota de cinco navios e a condição de vitória. |
+| US18 | A descrição do torneio aparece no campo e na pré-visualização, e o contador mostra 18 / 1000. |
+| US19 | A opção Best of 5 fica selecionada e o resumo FORMAT é atualizado. |
+| US20 | A opção 2 minutes fica selecionada e o resumo TIME / PLAYER é atualizado. |
+
+Na Parte 1, os Page Objects usavam `By`, `WebDriverWait` e
+`ExpectedConditions`. Na versão Selenide, `Selenide.open(url, PageClass.class)`
+inicializa os campos `SelenideElement` anotados com `@FindBy`. Os testes
+mantêm as verificações de aceitação com `shouldBe` e `shouldHave`, que
+aguardam a condição esperada. Na US18, `setValue` substitui a execução de
+JavaScript usada para preencher a descrição. O suporte comum regista os
+passos no Allure e anexa a URL e a captura final de cada teste.
+
+Para repetir a execução validada em Firefox, usa este comando em PowerShell:
+
+```powershell
+.\mvnw.cmd -Pselenide-113146 "-Dselenide.browser=firefox" test
+```
+
+O [relatório Allure da TestSuite_113146](reports/allure-results-report-2026-12-03_10-16-48_TestSuite_113146/index.html)
+regista os quatro testes aprovados na execução de 3 de dezembro de 2026.
