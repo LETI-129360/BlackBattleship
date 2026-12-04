@@ -1,0 +1,877 @@
+{
+  "id": "a3b951ef-92c5-4ae6-b98f-3827adbae100",
+  "version": "3.0",
+  "name": "TestSuite_129763",
+  "url": "http://www.google.com",
+  "urls": [
+    "http://www.google.com"
+  ],
+  "plugins": [],
+  "suites": [
+    {
+      "id": "616b8f7a-f343-4c00-8b9f-866c483006c5",
+      "name": "New Suite",
+      "parallel": false,
+      "persistSession": false,
+      "tests": [
+        "9e1913d9-a04f-4c67-891c-9b50ff1e4253"
+      ],
+      "timeout": 30000
+    },
+    {
+      "id": "35d3ae56-bff4-4bcf-a2a0-0fedb6a06b0d",
+      "name": "TestSuite_129763",
+      "persistSession": false,
+      "parallel": false,
+      "tests": [
+        "fb8fb0e6-4609-4b7f-92d3-f8cdfb4c08d9",
+        "d0ac09c8-ec62-4a61-9a15-7b9029d0c23a",
+        "9e1913d9-a04f-4c67-891c-9b50ff1e4253",
+        "bf2a1b17-bbd6-4cbf-875f-9260f8f6bdfa"
+      ],
+      "timeout": 30000
+    }
+  ],
+  "tests": [
+    {
+      "id": "9e1913d9-a04f-4c67-891c-9b50ff1e4253",
+      "name": "UserStoryTest4",
+      "commands": [
+        {
+          "id": "9918884e-a269-44d9-981d-70edf1375dcd",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "value": "",
+          "opensWindow": false,
+          "windowHandleName": "root"
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(1) > a .img-fluid",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "7177dd44-539a-4961-a33d-201f63b9509b",
+          "targets": [
+            [
+              "css=div:nth-of-type(1) > a .img-fluid",
+              "css:finder"
+            ],
+            [
+              "xpath=(//img[@alt='Battleship'])[1]",
+              "xpath:img"
+            ]
+          ],
+          "comment": "Carreguei na tecla do battleship"
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=app-juicy-button:nth-of-type(1) .front",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "5e46b7af-a59a-405b-a867-116aaa6a8784",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(1) .front",
+              "css:finder"
+            ],
+            [
+              "xpath=//span[contains(.,'Play with a friend')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=app-juicy-button:nth-of-type(2) .front",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "1228d6fe-ddf4-4ed5-87af-f887ba306170",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(2) .front",
+              "css:finder"
+            ],
+            [
+              "xpath=//span[contains(.,'Play vs robot')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=span > .flex-column > span:nth-of-type(1)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "95834d51-8197-4906-af55-bbda993aa091",
+          "targets": [
+            [
+              "css=span > .flex-column > span:nth-of-type(1)",
+              "css:finder"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=span > .flex-column > span:nth-of-type(1)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "5e37e173-6bf5-4868-98fd-c047e58647aa",
+          "targets": [
+            [
+              "css=span > .flex-column > span:nth-of-type(1)",
+              "css:finder"
+            ]
+          ],
+          "comment": "carreguei na tecla \"Convidar um amigo online\""
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(2) > div > button:nth-of-type(1) > p:nth-child(2)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "553748e7-4586-48d5-af1f-2a50c0e2ee55",
+          "targets": [
+            [
+              "css=div:nth-of-type(2) > div > button:nth-of-type(1) > p:nth-child(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=//p[contains(.,'Consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "comment": "Aceitei as restrições do jogo"
+        },
+        {
+          "command": "type",
+          "target": "css=.position-relative > .text-center",
+          "value": "Jogador129763",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "1a43c1e4-ec10-4cb1-993b-1fb5bf116f82",
+          "targets": [
+            [
+              "css=.position-relative > .text-center",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@type='text'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.align-items-center > .btn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "58499796-859f-4175-8526-42344c871719",
+          "targets": [
+            [
+              "css=.align-items-center > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Continue'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Continue')]",
+              "xpath:innerText"
+            ]
+          ],
+          "comment": "Cliquei na confirmação do meu nome de jogador"
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=.align-items-center > .btn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "69c7ea26-4aa4-4692-a916-0dab81474e7a",
+          "targets": [
+            [
+              "css=.align-items-center > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Continue'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Continue')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb8fb0e6-4609-4b7f-92d3-f8cdfb4c08d9",
+      "name": "UserStoryTest21",
+      "commands": [
+        {
+          "id": "4cf84a27-0bc0-4372-83ba-33c994922ec0",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "value": "",
+          "opensWindow": false,
+          "windowHandleName": "root"
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(1) > a .img-fluid",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "f3959f5d-9fd5-47cd-adac-46a3cf2c48c4",
+          "targets": [
+            [
+              "css=div:nth-of-type(1) > a .img-fluid",
+              "css:finder"
+            ],
+            [
+              "xpath=(//img[@alt='Battleship'])[1]",
+              "xpath:img"
+            ]
+          ],
+          "comment": "Cliquei no jogo battleship"
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=app-juicy-button:nth-of-type(2) .front",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "4d62b573-ec9c-43c5-83e3-c6e1005aa396",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(2) .front",
+              "css:finder"
+            ],
+            [
+              "xpath=//span[contains(.,'Play vs robot')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=app-juicy-button:nth-of-type(2) .front > span",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "3d8669d0-8f76-4cbb-a600-62cf4d4af0f3",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(2) .front > span",
+              "css:finder"
+            ]
+          ],
+          "comment": "Cliquei para jogar contra robô"
+        },
+        {
+          "command": "click",
+          "target": "css=.flex-column > .justify-content-end",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "9a397328-1f15-498f-89ee-63a96863c25f",
+          "targets": [
+            [
+              "css=.flex-column > .justify-content-end",
+              "css:finder"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//footer[contains(.,'Continue')]",
+              "xpath:innerText"
+            ]
+          ],
+          "comment": "Verificação de nickname sem o escrever"
+        },
+        {
+          "command": "click",
+          "target": "css=.position-relative > .text-center",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "514fe057-c5c5-4574-8d10-22f932a2adbb",
+          "targets": [
+            [
+              "css=.position-relative > .text-center",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@type='text'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "comment": "Verificação de nome de jogador"
+        },
+        {
+          "command": "type",
+          "target": "css=.position-relative > .text-center",
+          "value": "Jogador129763",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "242f09f9-e271-41f2-96ed-e5dd79abe3f0",
+          "targets": [
+            [
+              "css=.position-relative > .text-center",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@type='text'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(2) > div > button:nth-of-type(1) > p:nth-child(2)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "a09da9bb-80c0-4ea0-8000-0e69d1509995",
+          "targets": [
+            [
+              "css=div:nth-of-type(2) > div > button:nth-of-type(1) > p:nth-child(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=//p[contains(.,'Consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "comment": "Aceitação das privações"
+        },
+        {
+          "command": "click",
+          "target": "css=.align-items-center > .btn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "6c4aba76-c800-4913-9acf-201be1d735b9",
+          "targets": [
+            [
+              "css=.align-items-center > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Continue'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Continue')]",
+              "xpath:innerText"
+            ]
+          ],
+          "comment": "Confirmação do nome de jogador"
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=.align-items-center > .btn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "439e415c-76ea-4d2c-95fc-eda6e268fa62",
+          "targets": [
+            [
+              "css=.align-items-center > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Continue'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Continue')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf2a1b17-bbd6-4cbf-875f-9260f8f6bdfa",
+      "name": "UserStoryTest2",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "value": "",
+          "id": "0f46741f-a11c-495c-b92f-ae719ec5e7b7"
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(2) > div > button:nth-of-type(2) > p",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "b18a3213-846d-42f5-96f6-9357834996e7",
+          "targets": [
+            [
+              "css=div:nth-of-type(2) > div > button:nth-of-type(2) > p",
+              "css:finder"
+            ],
+            [
+              "xpath=//p[contains(.,'Do not consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "comment": "Aceitei as restrições do jogo"
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=div:nth-of-type(1) > a .img-fluid",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "9067bf58-1707-4300-a517-730fa39b414d",
+          "targets": [
+            [
+              "css=div:nth-of-type(1) > a .img-fluid",
+              "css:finder"
+            ],
+            [
+              "xpath=(//img[@alt='Battleship'])[1]",
+              "xpath:img"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(1) > a .img-fluid",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "8881fd70-e4a6-4e19-9702-05129c1f27fb",
+          "targets": [
+            [
+              "css=div:nth-of-type(1) > a .img-fluid",
+              "css:finder"
+            ],
+            [
+              "xpath=(//img[@alt='Battleship'])[1]",
+              "xpath:img"
+            ]
+          ],
+          "comment": "Cliquei para jogar contra um robô"
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=app-juicy-button:nth-of-type(1) .front",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "af53a772-5de8-432a-af5c-da59e194bb42",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(1) .front",
+              "css:finder"
+            ],
+            [
+              "xpath=//span[contains(.,'Play with a friend')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=app-juicy-button:nth-of-type(1) .front",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "60241cf7-add2-4bda-9921-9ae22f7908e8",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(1) .front",
+              "css:finder"
+            ],
+            [
+              "xpath=//span[contains(.,'Play with a friend')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=app-juicy-button:nth-of-type(2) .front > span",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "3bf5750f-4fd6-4198-a4f6-fb0b3ada29d3",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(2) .front > span",
+              "css:finder"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=app-juicy-button:nth-of-type(2) .front > span",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "4d2ad663-701f-4c68-bfd6-d681a8e0f7af",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(2) .front > span",
+              "css:finder"
+            ]
+          ],
+          "comment": "Escrevi o nome de jogador"
+        },
+        {
+          "command": "type",
+          "target": "css=.position-relative > .text-center",
+          "value": "Lab5Jogador129763",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "cc8fcff0-5c69-45ed-afdd-3a98bb1b4766",
+          "targets": [
+            [
+              "css=.position-relative > .text-center",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@type='text'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.align-items-center > .btn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "4641507e-ed73-4403-847c-a459efe02e5e",
+          "targets": [
+            [
+              "css=.align-items-center > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Continue'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Continue')]",
+              "xpath:innerText"
+            ]
+          ],
+          "comment": "Confirmei o nome de jogador"
+        }
+      ]
+    },
+    {
+      "id": "d0ac09c8-ec62-4a61-9a15-7b9029d0c23a",
+      "name": "UserStoryTest6",
+      "commands": [
+        {
+          "id": "dda6bf37-1470-4086-9e2c-3a5097427ad0",
+          "command": "open",
+          "target": "https://papergames.io/en/",
+          "value": "",
+          "opensWindow": false,
+          "windowHandleName": "root",
+          "Window Timeout": "15000",
+          "Window Handle Name": ""
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(1) > a .img-fluid",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "99ef851e-016c-4890-9b63-335e7cbc4965",
+          "targets": [
+            [
+              "css=div:nth-of-type(1) > a .img-fluid",
+              "css:finder"
+            ],
+            [
+              "xpath=(//img[@alt='Battleship'])[1]",
+              "xpath:img"
+            ]
+          ],
+          "comment": "Escolha do jogo Battleship + jogar contra robô"
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=app-juicy-button:nth-of-type(1) .front",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "a208a8db-25b2-4076-b0fb-1ccf8d17f5b4",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(1) .front",
+              "css:finder"
+            ],
+            [
+              "xpath=//span[contains(.,'Play with a friend')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=app-juicy-button:nth-of-type(2) .front > fa-icon",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "1cb92a12-530f-40c8-a68d-bc6ba7bfe276",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(2) .front > fa-icon",
+              "css:finder"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=app-juicy-button:nth-of-type(2) .front > span",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "f4457b5d-8180-4875-b3a3-ea7dd57568d4",
+          "targets": [
+            [
+              "css=app-juicy-button:nth-of-type(2) .front > span",
+              "css:finder"
+            ]
+          ],
+          "comment": "Escolha de nome de jogador"
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=div > [role=\"button\"] > span:nth-child(2)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "801d7ae3-fa1d-49d9-9d30-9fcf20fc808b",
+          "targets": [
+            [
+              "css=div > [role=\"button\"] > span:nth-child(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=//span[contains(.,'Learn more')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=div:nth-of-type(2) > div > button:nth-of-type(1) > p:nth-child(2)",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "46931a42-cf41-4f96-9850-2d55d19bb878",
+          "targets": [
+            [
+              "css=div:nth-of-type(2) > div > button:nth-of-type(1) > p:nth-child(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=//p[contains(.,'Consent')]",
+              "xpath:innerText"
+            ]
+          ],
+          "comment": "Aceitação das privações"
+        },
+        {
+          "command": "click",
+          "target": "css=.position-relative > .text-center",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "9216f6b5-0d41-418f-9864-0675847d903a",
+          "targets": [
+            [
+              "css=.position-relative > .text-center",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@type='text'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "comment": "Confirmação do nome de jogador"
+        },
+        {
+          "command": "type",
+          "target": "css=.position-relative > .text-center",
+          "value": "Jogador129763",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "a7465ab1-c6ad-4932-acfd-6fe413cc5374",
+          "targets": [
+            [
+              "css=.position-relative > .text-center",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@type='text'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.align-items-center > .btn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "0d7197bd-e9fb-4032-b625-5abc9dd328f3",
+          "targets": [
+            [
+              "css=.align-items-center > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Continue'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Continue')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "mouseOver",
+          "target": "css=.align-items-center > .btn",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "de5062bd-9061-41b2-a9da-d68c19051969",
+          "targets": [
+            [
+              "css=.align-items-center > .btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Continue'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Continue')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "dependencies": {},
+    "tests": [],
+    "jest": {
+      "extraGlobals": []
+    }
+  }
+}
