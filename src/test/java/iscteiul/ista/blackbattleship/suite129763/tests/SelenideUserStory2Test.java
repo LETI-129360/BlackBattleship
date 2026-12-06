@@ -10,6 +10,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import static com.codeborne.selenide.Selenide.closeWebDriver;
+import static com.codeborne.selenide.Selenide.open;
 import static com.codeborne.selenide.Selenide.page;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -23,7 +24,7 @@ class SelenideUserStory2Test {
     private static final String NICKNAME = "Lab5Jogador129763";
 
     /** Nome com que o papergames.io identifica o adversário computador. */
-    private static final String ROBOT_NAME = "PaperMan";
+    private static final String ROBOT_NAME = "Paper Man";
 
     private HomePage homePage;
     private NicknamePage nicknamePage;
@@ -40,6 +41,7 @@ class SelenideUserStory2Test {
     /** Cria as páginas através da Page Factory do Selenide. */
     @BeforeEach
     void setUp() {
+        open("about:blank");
         homePage = page(HomePage.class);
         nicknamePage = page(NicknamePage.class);
         gamePage = page(GamePage.class);
