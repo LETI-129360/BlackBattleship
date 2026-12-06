@@ -10,6 +10,15 @@
 | LETI | 129360 | Francisco Farinha |
 | LETI | 129763 | Rebeca Noronha |
 
+## Vídeo de demonstração — Ficha 5
+
+Demonstração da execução das três test suites de Selenide
+e apresentação dos relatórios Allure do Grupo 7.
+
+[![Vídeo de demonstração](https://img.youtube.com/vi/OUm5tU-3njA/0.jpg)](https://youtu.be/OUm5tU-3njA)
+
+[▶ Ver vídeo no YouTube](https://youtu.be/OUm5tU-3njA)
+
 ## Product Backlog — Batalha Naval
 
 Backlog proposto para o jogo de Batalha Naval do papergames.io, em português de Portugal.
