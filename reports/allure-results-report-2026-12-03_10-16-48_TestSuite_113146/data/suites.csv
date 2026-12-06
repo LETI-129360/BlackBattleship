@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","8079","US19 — Escolher Best of 5 (Selenide)","","2026-12-03","passed","2026-12-03","","iscteiul.ista.blackbattleship.suite113146.tests.SelenideUserStory19Test","iscteiul.ista.blackbattleship.suite113146.tests.SelenideUserStory19Test","userStory19"
+"","7879","US20 — Definir dois minutos por jogador (Selenide)","","2026-12-03","passed","2026-12-03","","iscteiul.ista.blackbattleship.suite113146.tests.SelenideUserStory20Test","iscteiul.ista.blackbattleship.suite113146.tests.SelenideUserStory20Test","userStory20"
+"","10612","US18 — Descrever um torneio (Selenide)","","2026-12-03","passed","2026-12-03","","iscteiul.ista.blackbattleship.suite113146.tests.SelenideUserStory18Test","iscteiul.ista.blackbattleship.suite113146.tests.SelenideUserStory18Test","userStory18"
+"","7269","US05 — Consultar as regras (Selenide)","","2026-12-03","passed","2026-12-03","","iscteiul.ista.blackbattleship.suite113146.tests.SelenideUserStory5Test","iscteiul.ista.blackbattleship.suite113146.tests.SelenideUserStory5Test","userStory5"
